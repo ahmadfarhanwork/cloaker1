@@ -1,7 +1,7 @@
 export default function handler(req, res) {
     // URLs to redirect
-    const whitePageURL = "https://www.bgstore.ae/products/boy-brown-shoes";
-    const blackPageURL = "https://luvcshap.lovable.app/";
+    const whitePageURL = "https://en.zalando.de/affenzahn-baby-shoes-rosa-af716i00p-j11.html";
+    const blackPageURL = "https://v0-punktewelt.vercel.app";
   
     // Parse the UTM parameters from the request URL
     const queryParams = new URLSearchParams(req.url.split('?')[1]);
